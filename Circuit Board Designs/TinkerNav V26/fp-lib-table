@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Footprints") (type "KiCad") (uri "/Users/christianpedersen/Documents/KiCad/Libraries/Footprints.pretty") (options "") (descr "Personal library V25 was built from (KiCad 9 global table; KiCad 10's global table has no Footprints entry)"))
+	(lib (name "TinkerRocket") (type "KiCad") (uri "/Users/christianpedersen/Projects/ModelRockets/TinkerRocket-Hardware/hardware/footprints/Footprints.pretty") (options "") (descr "TinkerRocket hardware library (TinkerRocket-Hardware checkout); PX1105R 1.8 mm land from PR 1930"))
+)
